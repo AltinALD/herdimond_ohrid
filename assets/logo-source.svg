@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 420" fill="none">
+  <defs>
+    <linearGradient id="flamingo" x1="80" y1="20" x2="280" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2bdc3"/>
+      <stop offset="0.5" stop-color="#e8a0a8"/>
+      <stop offset="1" stop-color="#d07a86"/>
+    </linearGradient>
+    <linearGradient id="flamingo-shade" x1="200" y1="120" x2="280" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8a0a8" stop-opacity="0"/>
+      <stop offset="1" stop-color="#c56b78" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <!-- elegant standing flamingo silhouette -->
+  <g transform="translate(24 8)">
+    <path fill="url(#flamingo)" d="
+      M168 42
+      C152 42 142 52 136 64
+      C128 80 126 98 132 114
+      C118 128 108 148 104 170
+      C98 198 104 224 122 242
+      C138 258 160 264 182 258
+      C198 254 210 244 218 230
+      C226 248 238 258 254 258
+      C268 258 278 248 276 234
+      C274 220 260 210 244 208
+      C236 176 228 148 220 124
+      C212 98 206 78 198 62
+      C190 46 182 38 168 42
+      Z"/>
+    <!-- neck refinement -->
+    <path fill="url(#flamingo)" d="
+      M136 64
+      C118 84 108 108 104 136
+      C100 160 104 182 116 200
+      C124 212 136 218 148 214
+      C160 210 166 196 162 178
+      C156 152 148 128 136 104
+      C130 88 128 74 136 64
+      Z"/>
+    <!-- head -->
+    <ellipse cx="154" cy="52" rx="16" ry="12" transform="rotate(-12 154 52)" fill="url(#flamingo)"/>
+    <!-- beak -->
+    <path fill="#141414" d="M142 50 L118 44 L120 54 L138 56 Z"/>
+    <!-- eye -->
+    <circle cx="150" cy="48" r="2.8" fill="#141414"/>
+    <!-- wing shade -->
+    <path fill="url(#flamingo-shade)" d="M188 188 C204 182 218 192 214 210 C206 206 196 198 188 188 Z"/>
+    <!-- leg -->
+    <path stroke="#d07a86" stroke-width="4.5" stroke-linecap="round" d="M156 258 L148 332"/>
+    <path stroke="#d07a86" stroke-width="4.5" stroke-linecap="round" d="M148 332 L132 332"/>
+  </g>
+
+  <text x="180" y="392"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', Times, serif"
+    font-size="28"
+    letter-spacing="9"
+    fill="#141414">HER DIAMOND</text>
+</svg>

@@ -1,53 +1,66 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="mk">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pet Shop Online — Nga putrat tek pendet & luspat</title>
-  <meta name="description" content="Dyqani online i kafshëve shtëpiake në Fier. Ushqim, aksesorë dhe kujdes për macet, qentë, zogjtë dhe peshqit. Posta 300 lekë." />
+  <title>HER Diamond — Fine Diamond Jewelry · Ohrid</title>
+  <meta name="description" content="Сертифицирани дијаманти и злато. Fine Diamond Jewelry од Ohrid — @herdiamond.mk" />
   <link rel="icon" href="assets/logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Се вчитува">
+    <div class="loader-inner">
+      <div class="loader-flamingo" aria-hidden="true">
+        <img src="assets/logo.png" alt="" class="loader-mark" width="120" height="120" />
+      </div>
+      <p class="loader-brand">HER Diamond</p>
+      <p class="loader-tagline">Fine Diamond Jewelry</p>
+      <div class="loader-track" aria-hidden="true">
+        <span class="loader-fill"></span>
+      </div>
+    </div>
+  </div>
+
   <div class="grain" aria-hidden="true"></div>
 
   <header class="site-header" id="header">
     <div class="container header-inner">
-      <a class="brand" href="#kryefaqja" aria-label="Pet Shop Online">
+      <a class="brand" href="#kryefaqja" aria-label="HER Diamond">
         <img src="assets/logo.png" alt="" class="brand-mark" width="48" height="48" />
         <span class="brand-text">
-          <span class="brand-name">Pet Shop Online</span>
-          <span class="brand-handle">@pet.shop.online_</span>
+          <span class="brand-name">HER Diamond</span>
+          <span class="brand-handle">@herdiamond.mk</span>
         </span>
       </a>
 
-      <nav class="nav" aria-label="Menu kryesor">
-        <a href="#kategorite">Kategoritë</a>
-        <a href="#produkte">Produktet</a>
-        <a href="#markat">Markat</a>
+      <nav class="nav" aria-label="Главно мени">
+        <a href="#kategorite">Колекции</a>
+        <a href="#produkte">Производи</a>
+        <a href="#markat">За нас</a>
         <a href="#instagram">Instagram Live</a>
-        <a href="#rreth">Rreth nesh</a>
+        <a href="#rreth">Контакт</a>
       </nav>
 
       <div class="header-actions">
-        <button class="icon-btn search-toggle" type="button" aria-label="Kërko" id="searchToggle">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <button class="icon-btn search-toggle" type="button" aria-label="Пребарај" id="searchToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
         </button>
-        <button class="cart-btn" type="button" id="cartOpen" aria-label="Hap shportën">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <button class="cart-btn" type="button" id="cartOpen" aria-label="Отвори кошничка">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
           <span class="cart-count" id="cartCount">0</span>
         </button>
-        <button class="nav-toggle" type="button" id="navToggle" aria-label="Menu">
+        <button class="nav-toggle" type="button" id="navToggle" aria-label="Мени">
           <span></span><span></span>
         </button>
       </div>
     </div>
     <div class="search-bar" id="searchBar" hidden>
       <div class="container">
-        <input type="search" id="searchInput" placeholder="Kërko ushqim, aksesorë, marka..." autocomplete="off" />
+        <input type="search" id="searchInput" placeholder="Пребарај прстени, накит, дијаманти..." autocomplete="off" />
       </div>
     </div>
   </header>
@@ -56,41 +69,47 @@
     <!-- HERO -->
     <section class="hero" id="kryefaqja">
       <div class="hero-media">
-        <img src="assets/hero-pets.jpg" alt="Mace dhe qen të lumtur" class="hero-img" />
+        <video class="hero-video" autoplay muted loop playsinline poster="assets/product-rings-stones.jpg">
+          <source src="assets/hero.mp4" type="video/mp4" />
+        </video>
         <div class="hero-veil"></div>
       </div>
       <div class="container hero-content">
+        <p class="hero-eyebrow reveal">Fine Diamond Jewelry · Ohrid</p>
         <div class="hero-brand-block reveal">
-          <img src="assets/logo.png" alt="Pet Shop Online logo" class="hero-logo" />
-          <h1 class="hero-brand">Pet Shop Online</h1>
+          <img src="assets/logo.png" alt="HER Diamond logo" class="hero-logo" />
+          <h1 class="hero-brand">HER Diamond</h1>
         </div>
-        <p class="hero-tagline reveal delay-1">Nga putrat tek pendet &amp; luspat</p>
-        <p class="hero-lead reveal delay-2">Gjithçka për miqtë tuaj me putra, pendë dhe luspa — me dërgesë në të gjithë Shqipërinë.</p>
+        <p class="hero-tagline reveal delay-1">Безвременска убавина во секој детал</p>
+        <p class="hero-lead reveal delay-2">Сертифицирани дијаманти и злато — создадени во совршена хармонија. Злато и дијаманти споени за вас.</p>
         <div class="hero-cta reveal delay-3">
-          <a href="#produkte" class="btn btn-primary">Shfleto produktet</a>
-          <a href="#instagram" class="btn btn-ghost">Shiko Instagram Live</a>
+          <a href="#produkte" class="btn btn-primary">Истражи колекција</a>
+          <a href="#instagram" class="btn btn-ghost">@herdiamond.mk</a>
         </div>
       </div>
+      <button class="hero-scroll" type="button" aria-label="Scroll down" onclick="document.getElementById('kategorite').scrollIntoView({behavior:'smooth'})">
+        <span></span>
+      </button>
     </section>
 
     <!-- TRUST STRIP -->
-    <section class="trust" aria-label="Përparësitë">
+    <section class="trust" aria-label="Предности">
       <div class="container trust-grid">
         <div class="trust-item">
-          <strong>41.9k+</strong>
-          <span>ndjekës në Instagram</span>
+          <strong>100%</strong>
+          <span>сертифицирани дијаманти</span>
         </div>
         <div class="trust-item">
-          <strong>300 lekë</strong>
-          <span>posta në të gjithë vendin</span>
+          <strong>18K / 14K</strong>
+          <span>злато и платина</span>
         </div>
         <div class="trust-item">
-          <strong>Fier</strong>
-          <span>rruga Ramiz Aranitasi</span>
+          <strong>Ohrid</strong>
+          <span>локален atelier</span>
         </div>
         <div class="trust-item">
-          <strong>24/7</strong>
-          <span>porosi online</span>
+          <strong>DM</strong>
+          <span>персонализирани нарачки</span>
         </div>
       </div>
     </section>
@@ -99,39 +118,39 @@
     <section class="section categories" id="kategorite">
       <div class="container">
         <header class="section-head reveal">
-          <h2>Kategoritë</h2>
-          <p>Zgjidh sipas kafshës ose nevojës — nga ushqimi premium te aksesorët e ditës së sotme.</p>
+          <h2>Колекции</h2>
+          <p>Изберете по стил — од класични солитаири до смели multi-stone парчиња.</p>
         </header>
         <div class="cat-grid">
-          <button class="cat-card reveal" data-filter="mace" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&q=80')"></span>
-            <span class="cat-label">Macet</span>
-            <span class="cat-count">Ushqim · tirare · lodra</span>
+          <button class="cat-card reveal" data-filter="prsten" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-grapes-rings.jpg')"></span>
+            <span class="cat-label">Прстени</span>
+            <span class="cat-count">Solitaire · Halo · Three-stone</span>
           </button>
-          <button class="cat-card reveal delay-1" data-filter="qen" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600&q=80')"></span>
-            <span class="cat-label">Qentë</span>
-            <span class="cat-count">Ushqim · rripa · kujdes</span>
+          <button class="cat-card reveal delay-1" data-filter="ogrlitsa" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-sapphire-necklace.jpg')"></span>
+            <span class="cat-label">Огрлици</span>
+            <span class="cat-count">Sapphire · Diamond · Y-drop</span>
           </button>
-          <button class="cat-card reveal delay-2" data-filter="zog" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=600&q=80')"></span>
-            <span class="cat-label">Zogjtë</span>
-            <span class="cat-count">Farë · kafaze · vitaminë</span>
+          <button class="cat-card reveal delay-2" data-filter="komplet" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-emerald-set.jpg')"></span>
+            <span class="cat-label">Комплети</span>
+            <span class="cat-count">Emerald · Diamond · Swirl</span>
           </button>
-          <button class="cat-card reveal delay-3" data-filter="peshk" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?w=600&q=80')"></span>
-            <span class="cat-label">Peshqit</span>
-            <span class="cat-count">Ushqim · akuariume</span>
+          <button class="cat-card reveal delay-3" data-filter="dijamant" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-diamond-set.jpg')"></span>
+            <span class="cat-label">Дијаманти</span>
+            <span class="cat-count">Emerald-cut · Halo · Pavé</span>
           </button>
-          <button class="cat-card reveal" data-filter="ushqim" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=600&q=80')"></span>
-            <span class="cat-label">Ushqim</span>
-            <span class="cat-count">Royal Canin · WELLFED</span>
+          <button class="cat-card reveal" data-filter="safir" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-sapphire-rings.jpg')"></span>
+            <span class="cat-label">Сафири</span>
+            <span class="cat-count">Royal blue · Halo · Cocktail</span>
           </button>
-          <button class="cat-card reveal delay-1" data-filter="aksesor" type="button">
-            <span class="cat-visual" style="--img:url('https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=600&q=80')"></span>
-            <span class="cat-label">Aksesorë</span>
-            <span class="cat-count">Trixie · transport · lodra</span>
+          <button class="cat-card reveal delay-1" data-filter="ekskluzivno" type="button">
+            <span class="cat-visual" style="--img:url('assets/product-swirl-set.jpg')"></span>
+            <span class="cat-label">Ексклузивно</span>
+            <span class="cat-count">Multi-stone · Limited edition</span>
           </button>
         </div>
       </div>
@@ -142,44 +161,44 @@
       <div class="container">
         <header class="section-head section-head--row reveal">
           <div>
-            <h2>Produktet e zgjedhura</h2>
-            <p>Përzgjedhje për pitch — çmime shembull në lekë.</p>
+            <h2>Избрани парчиња</h2>
+            <p>Demo за pitch — цени во денари (MKD).</p>
           </div>
           <div class="filter-chips" id="filterChips">
-            <button class="chip is-active" data-filter="all" type="button">Të gjitha</button>
-            <button class="chip" data-filter="mace" type="button">Macet</button>
-            <button class="chip" data-filter="qen" type="button">Qentë</button>
-            <button class="chip" data-filter="ushqim" type="button">Ushqim</button>
-            <button class="chip" data-filter="aksesor" type="button">Aksesorë</button>
+            <button class="chip is-active" data-filter="all" type="button">Сите</button>
+            <button class="chip" data-filter="prsten" type="button">Прстени</button>
+            <button class="chip" data-filter="ogrlitsa" type="button">Огрлици</button>
+            <button class="chip" data-filter="komplet" type="button">Комплети</button>
+            <button class="chip" data-filter="dijamant" type="button">Дијаманти</button>
           </div>
         </header>
         <div class="product-grid" id="productGrid"></div>
       </div>
     </section>
 
-    <!-- BRANDS -->
+    <!-- BRANDS / VALUES -->
     <section class="section brands" id="markat">
       <div class="container">
         <header class="section-head reveal">
-          <h2>Markat që besojnë klientët</h2>
-          <p>Të njëjtat marka që shfaqen në highlight-et e Instagram — tani në dyqanin online.</p>
+          <h2>Зошто HER Diamond?</h2>
+          <p>Истата естетика што ја следите на Instagram — сега како целосна e-commerce платформа.</p>
         </header>
         <div class="brand-rail reveal">
           <article class="brand-tile">
-            <span class="brand-badge">Royal Canin</span>
-            <p>Ushqim i specializuar sipas racës dhe moshës.</p>
+            <span class="brand-badge">Certified</span>
+            <p>Секој дијамант со сертификат и transparent origin — доверба без компромис.</p>
           </article>
           <article class="brand-tile">
-            <span class="brand-badge">WELLFED</span>
-            <p>Ushqim cilësor për energji dhe shëndet të përditshëm.</p>
+            <span class="brand-badge">Handcrafted</span>
+            <p>Рачна изработка во atelier во Ohrid — внимание на секој детал.</p>
           </article>
           <article class="brand-tile">
-            <span class="brand-badge">Trixie</span>
-            <p>Aksesorë, lodra dhe kujdes — nga ftohja verore te transporti.</p>
+            <span class="brand-badge">Custom</span>
+            <p>Персонализирани нарачки преку DM — engagement rings, wedding sets и повеќе.</p>
           </article>
           <article class="brand-tile">
-            <span class="brand-badge">Ciao Churu</span>
-            <p>Snack kremoz që macet e adhurojnë.</p>
+            <span class="brand-badge">Timeless</span>
+            <p>Класичен луксуз со современ twist — за секој момент што заслужува да трае.</p>
           </article>
         </div>
       </div>
@@ -190,49 +209,48 @@
       <div class="container">
         <header class="section-head reveal">
           <h2>Instagram Live View</h2>
-          <p>Dritarja e drejtpërdrejtë e komunitetit — 41.9k ndjekës, foto klientësh dhe produktet e ditës.</p>
+          <p>Жив feed од @herdiamond.mk — social proof и e-commerce на еден екран.</p>
         </header>
 
         <div class="ig-stage reveal">
           <div class="ig-window" id="igWindow">
             <div class="ig-chrome">
               <div class="ig-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <div class="ig-url">instagram.com/pet.shop.online_</div>
-              <a class="ig-open" href="https://www.instagram.com/pet.shop.online_/" target="_blank" rel="noopener">Hap profilin ↗</a>
+              <div class="ig-url">instagram.com/herdiamond.mk</div>
+              <a class="ig-open" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener">Отвори профил ↗</a>
             </div>
 
             <div class="ig-body">
               <aside class="ig-profile-pane">
                 <div class="ig-avatar-wrap">
-                  <img src="assets/logo.png" alt="Profili Pet Shop Online" class="ig-avatar" />
+                  <img src="assets/logo.png" alt="HER Diamond профил" class="ig-avatar" />
                 </div>
                 <div class="ig-meta">
                   <div class="ig-user-row">
-                    <h3>pet.shop.online_</h3>
-                    <span class="ig-verified" title="I verifikuar">✓</span>
+                    <h3>herdiamond.mk</h3>
                   </div>
                   <div class="ig-stats">
-                    <div><strong>737</strong> postime</div>
-                    <div><strong>41.9k</strong> ndjekës</div>
-                    <div><strong>4,605</strong> ndjekje</div>
+                    <div><strong>127</strong> објави</div>
+                    <div><strong>8.2k</strong> следбеници</div>
+                    <div><strong>412</strong> следи</div>
                   </div>
-                  <p class="ig-name">Pet Shop</p>
-                  <p class="ig-bio">🐾 Nga putrat tek pendet &amp; luspat<br />🐈🐕🦜🐟<br />📍 Fier, rruga “Ramiz Aranitasi”, lagja “11 Janari”<br />📍 300 lekë posta</p>
+                  <p class="ig-name">HER Diamond</p>
+                  <p class="ig-bio">Fine Diamond Jewelry<br />Certified Diamonds &amp; Gold<br />📍 Ohrid, North Macedonia<br />💬 DM for inquiries</p>
                   <div class="ig-actions">
-                    <a class="btn btn-ig" href="https://www.instagram.com/pet.shop.online_/" target="_blank" rel="noopener">Ndiq</a>
-                    <a class="btn btn-ig-ghost" href="https://www.instagram.com/pet.shop.online_/" target="_blank" rel="noopener">Mesazh</a>
+                    <a class="btn btn-ig" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener">Следи</a>
+                    <a class="btn btn-ig-ghost" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener">Порака</a>
                   </div>
                 </div>
               </aside>
 
               <div class="ig-feed">
-                <div class="ig-highlights" aria-label="Highlight-et">
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>summer</small></div>
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>klientët</small></div>
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>WELLFED</small></div>
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Royal Canin</small></div>
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Trixie</small></div>
-                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Ciao Churu</small></div>
+                <div class="ig-highlights" aria-label="Highlights">
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Rings</small></div>
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Necklaces</small></div>
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Emerald</small></div>
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Sapphire</small></div>
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Bridal</small></div>
+                  <div class="ig-hl"><span class="ig-hl-ring"></span><small>Custom</small></div>
                 </div>
                 <div class="ig-grid" id="igGrid"></div>
               </div>
@@ -240,13 +258,13 @@
           </div>
 
           <div class="ig-aside">
-            <h3>Pse Instagram Live në platformë?</h3>
+            <h3>Зошто Instagram Live на платформата?</h3>
             <ul>
-              <li>Klientët shohin produktet reale dhe foto nga komuniteti.</li>
-              <li>Ndërton besim — e njëjta markë që ndjekin tashmë.</li>
-              <li>Ideal për pitch: social proof + e-commerce në një ekran.</li>
+              <li>Клиентите ја гледаат вистинската естетика на брендот — studio shots, lifestyle, product.</li>
+              <li>Гради доверба — истиот @herdiamond.mk што го следат веќе.</li>
+              <li>Идеално за pitch: луксуз + social proof + online shop во еден flow.</li>
             </ul>
-            <a class="btn btn-primary" href="https://www.instagram.com/pet.shop.online_/" target="_blank" rel="noopener">Vizito @pet.shop.online_</a>
+            <a class="btn btn-primary" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener">Посети @herdiamond.mk</a>
           </div>
         </div>
       </div>
@@ -256,19 +274,19 @@
     <section class="section about" id="rreth">
       <div class="container about-grid">
         <div class="about-copy reveal">
-          <h2>Dyqani juaj i besuar në Fier</h2>
-          <p>Pet Shop Online sjell në web të njëjtën përvojë që mijëra klientë e njohin nga Instagram: këshilla, produkte të zgjedhura dhe dërgesë të shpejtë.</p>
+          <h2>Atelier во срцето на Ohrid</h2>
+          <p>HER Diamond ја носи fine jewelry естетиката од Instagram на web — сертифицирани камења, злато и platina, и персонализирана услуга за секоја нарачка.</p>
           <ul class="about-list">
-            <li><strong>Adresa:</strong> Fier, rruga “Ramiz Aranitasi”, lagja “11 Janari”</li>
-            <li><strong>Posta:</strong> 300 lekë në të gjithë Shqipërinë</li>
-            <li><strong>Kafshët:</strong> macet, qentë, zogjtë, peshqit dhe më shumë</li>
+            <li><strong>Локација:</strong> Ohrid, North Macedonia</li>
+            <li><strong>Нарачки:</strong> DM на Instagram или преку платформата</li>
+            <li><strong>Специјалности:</strong> Engagement rings, wedding sets, custom design</li>
           </ul>
-          <a class="btn btn-primary" href="https://maps.google.com/?q=Fier+Ramiz+Aranitasi" target="_blank" rel="noopener">Hap në Google Maps</a>
+          <a class="btn btn-primary" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener">Контактирајте нè</a>
         </div>
         <div class="about-card reveal delay-2">
           <img src="assets/logo.png" alt="" class="about-logo" />
-          <p class="about-pitch-label">Demo për pitch</p>
-          <p class="about-pitch">Platformë e-commerce e gatshme për prezantim — katalog, kategori, shportë dhe dritare Instagram Live.</p>
+          <p class="about-pitch-label">Demo за pitch</p>
+          <p class="about-pitch">E-commerce платформа за луксузен nakit — hero video, каталог, кошничка и Instagram Live view.</p>
         </div>
       </div>
     </section>
@@ -279,31 +297,30 @@
       <div class="footer-brand">
         <img src="assets/logo.png" alt="" width="40" height="40" />
         <div>
-          <strong>Pet Shop Online</strong>
-          <span>Nga putrat tek pendet &amp; luspat</span>
+          <strong>HER Diamond</strong>
+          <span>Fine Diamond Jewelry · Ohrid</span>
         </div>
       </div>
-      <p class="footer-note">© 2026 Pet Shop Online · Fier, Shqipëri · Demo pitch</p>
+      <p class="footer-note">© 2026 HER Diamond · @herdiamond.mk · Demo pitch</p>
     </div>
   </footer>
 
   <!-- CART DRAWER -->
   <div class="cart-overlay" id="cartOverlay" hidden></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Shporta">
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Кошничка">
     <div class="cart-head">
-      <h2>Shporta</h2>
-      <button type="button" class="icon-btn" id="cartClose" aria-label="Mbyll">✕</button>
+      <h2>Кошничка</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Затвори">✕</button>
     </div>
     <div class="cart-items" id="cartItems"></div>
     <div class="cart-foot">
-      <div class="cart-ship">Posta: <strong>300 lekë</strong></div>
-      <div class="cart-total">Totali: <strong id="cartTotal">0 lekë</strong></div>
-      <button class="btn btn-primary btn-block" type="button" id="checkoutBtn">Përfundo porosinë</button>
-      <p class="cart-hint">Demo pitch — porosia nuk dërgohet realisht.</p>
+      <div class="cart-ship">Достава: <strong>Бесплатно</strong> (demo)</div>
+      <div class="cart-total">Total: <strong id="cartTotal">0 ден.</strong></div>
+      <button class="btn btn-primary btn-block" type="button" id="checkoutBtn">Заврши нарачка</button>
+      <p class="cart-hint">Demo pitch — нарачката не се праќа реално.</p>
     </div>
   </aside>
 
-  <!-- TOAST -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="js/app.js"></script>

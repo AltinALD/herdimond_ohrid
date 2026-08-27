@@ -1,114 +1,114 @@
 const PRODUCTS = [
   {
-    id: "rc-kitten",
-    title: "Royal Canin Kitten",
-    brand: "Royal Canin",
-    desc: "Ushqim i plotë për kotele në rritje.",
-    price: 2800,
-    tags: ["mace", "ushqim"],
-    badge: "Best seller",
-    img: "https://images.unsplash.com/photo-1589924691995-400dc9ecc119?w=700&q=80",
+    id: "halo-emerald",
+    title: "Emerald Halo Ring",
+    brand: "HER Diamond",
+    desc: "Princess-cut emerald во halo setting — 18K white gold.",
+    price: 89000,
+    tags: ["prsten", "komplet", "ekskluzivno"],
+    badge: "Signature",
+    img: "assets/product-emerald-set.jpg",
   },
   {
-    id: "wellfed-dog",
-    title: "WELLFED Adult Dog",
-    brand: "WELLFED",
-    desc: "Formula e balancuar për qen aktivë.",
-    price: 3200,
-    tags: ["qen", "ushqim"],
-    badge: "I ri",
-    img: "https://images.unsplash.com/photo-1568640347023-a616a30bc3bd?w=700&q=80",
+    id: "swirl-set",
+    title: "Swirl Multi-Stone Set",
+    brand: "HER Diamond",
+    desc: "Prsten, ogrlica и earring — topaz, amethyst, citrine.",
+    price: 125000,
+    tags: ["komplet", "ekskluzivno"],
+    badge: "Limited",
+    img: "assets/product-swirl-set.jpg",
   },
   {
-    id: "trixie-cool",
-    title: "Trixie dyshek ftohës",
-    brand: "Trixie",
-    desc: "Superhero i verës për miqtë me putra.",
-    price: 1900,
-    tags: ["mace", "qen", "aksesor"],
-    badge: "Verë",
-    img: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=700&q=80",
+    id: "sapphire-necklace",
+    title: "Royal Sapphire Necklace",
+    brand: "HER Diamond",
+    desc: "Oval sapphire pendant со pavé V-chain — platinum.",
+    price: 156000,
+    tags: ["ogrlitsa", "safir"],
+    badge: "New",
+    img: "assets/product-sapphire-necklace.jpg",
   },
   {
-    id: "churu",
-    title: "Ciao Churu Mix",
-    brand: "Ciao Churu",
-    desc: "Snack kremoz — 20 tuba shije të përziera.",
-    price: 1200,
-    tags: ["mace", "ushqim"],
-    badge: "Favorit",
-    img: "https://images.unsplash.com/photo-1574158622682-e40e69881006?w=700&q=80",
+    id: "diamond-parure",
+    title: "Diamond Parure Set",
+    brand: "HER Diamond",
+    desc: "Emerald-cut necklace, earrings и prsteni — full pavé.",
+    price: 245000,
+    tags: ["komplet", "dijamant"],
+    badge: "Bridal",
+    img: "assets/product-diamond-set.jpg",
   },
   {
-    id: "cat-tree",
-    title: "Tirare luksoze për mace",
-    brand: "Pet Shop",
-    desc: "Kullë me disa nivele, gërvishtje dhe fole.",
-    price: 8900,
-    tags: ["mace", "aksesor"],
-    badge: "Premium",
-    img: "https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=700&q=80",
-  },
-  {
-    id: "bubble-bag",
-    title: "Çantë transportuese Bubble",
-    brand: "Trixie",
-    desc: "Transport transparent dhe i rehatshëm.",
-    price: 4500,
-    tags: ["mace", "qen", "aksesor"],
+    id: "sapphire-cocktail",
+    title: "Sapphire Cocktail Rings",
+    brand: "HER Diamond",
+    desc: "Emerald & oval sapphire duo — statement pieces.",
+    price: 98000,
+    tags: ["prsten", "safir"],
     badge: "Trend",
-    img: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=700&q=80",
+    img: "assets/product-sapphire-rings.jpg",
   },
   {
-    id: "bird-seed",
-    title: "Përzierje farash për zogj",
-    brand: "Pet Shop",
-    desc: "Ushqim ditor për zogjtë e kafazit.",
-    price: 650,
-    tags: ["zog", "ushqim"],
+    id: "grapes-trio",
+    title: "Three-Stone Diamond Trio",
+    brand: "HER Diamond",
+    desc: "Oval center со pear side stones — editorial collection.",
+    price: 178000,
+    tags: ["prsten", "dijamant", "ekskluzivno"],
+    badge: "Editorial",
+    img: "assets/product-grapes-rings.jpg",
+  },
+  {
+    id: "marquise-solitaire",
+    title: "Marquise Solitaire",
+    brand: "HER Diamond",
+    desc: "Marquise-cut diamond на river stone aesthetic — solitaire.",
+    price: 112000,
+    tags: ["prsten", "dijamant"],
+    badge: "Classic",
+    img: "assets/product-rings-stones.jpg",
+  },
+  {
+    id: "halo-emerald-pendant",
+    title: "Emerald Y-Drop Pendant",
+    brand: "HER Diamond",
+    desc: "Matching pendant од emerald set — delicate chain.",
+    price: 67000,
+    tags: ["ogrlitsa", "komplet"],
     badge: null,
-    img: "https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=700&q=80",
+    img: "assets/product-emerald-set.jpg",
   },
   {
-    id: "fish-flakes",
-    title: "Flake për peshq ornamentalë",
-    brand: "Pet Shop",
-    desc: "Ushqim i lehtë për akuariume të vogla.",
-    price: 480,
-    tags: ["peshk", "ushqim"],
+    id: "pave-band",
+    title: "Pavé Diamond Band",
+    brand: "HER Diamond",
+    desc: "Full pavé band — stackable, 14K white gold.",
+    price: 42000,
+    tags: ["prsten", "dijamant"],
     badge: null,
-    img: "https://images.unsplash.com/photo-1522069169874-c58ec4b76be5?w=700&q=80",
-  },
-  {
-    id: "dog-tag",
-    title: "Plakë identifikimi personalizuar",
-    brand: "Pet Shop",
-    desc: "Engravim me emrin e kafshës suaj.",
-    price: 900,
-    tags: ["qen", "mace", "aksesor"],
-    badge: "Dhuratë",
-    img: "https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=700&q=80",
+    img: "assets/product-diamond-set.jpg",
   },
 ];
 
 const IG_POSTS = [
-  { img: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400&q=80", likes: "2.1k" },
-  { img: "https://images.unsplash.com/photo-1574158622682-e40e69881006?w=400&q=80", likes: "3.4k" },
-  { img: "https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400&q=80", likes: "1.8k" },
-  { img: "https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=400&q=80", likes: "980" },
-  { img: "https://images.unsplash.com/photo-1545249390-6bdfa286032f?w=400&q=80", likes: "1.2k" },
-  { img: "https://images.unsplash.com/photo-1601758228041-f3b2795255f1?w=400&q=80", likes: "2.7k" },
-  { img: "https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=400&q=80", likes: "4.0k" },
-  { img: "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=400&q=80", likes: "5.1k" },
-  { img: "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=400&q=80", likes: "1.5k" },
+  { img: "assets/product-rings-stones.jpg", likes: "1.2k" },
+  { img: "assets/product-emerald-set.jpg", likes: "2.4k" },
+  { img: "assets/product-swirl-set.jpg", likes: "1.8k" },
+  { img: "assets/product-sapphire-necklace.jpg", likes: "3.1k" },
+  { img: "assets/product-diamond-set.jpg", likes: "4.2k" },
+  { img: "assets/product-sapphire-rings.jpg", likes: "1.5k" },
+  { img: "assets/product-grapes-rings.jpg", likes: "2.9k" },
+  { img: "assets/product-emerald-set.jpg", likes: "1.1k" },
+  { img: "assets/product-diamond-set.jpg", likes: "3.6k" },
 ];
 
-const SHIPPING = 300;
-const formatLeke = (n) =>
-  new Intl.NumberFormat("sq-AL").format(n) + " lekë";
+const SHIPPING = 0;
+const formatMKD = (n) =>
+  new Intl.NumberFormat("mk-MK").format(n) + " ден.";
 
 const state = {
-  cart: JSON.parse(localStorage.getItem("pso-cart") || "[]"),
+  cart: JSON.parse(localStorage.getItem("herdiamond-cart") || "[]"),
   filter: "all",
   query: "",
 };
@@ -129,7 +129,7 @@ const els = {
 };
 
 function saveCart() {
-  localStorage.setItem("pso-cart", JSON.stringify(state.cart));
+  localStorage.setItem("herdiamond-cart", JSON.stringify(state.cart));
 }
 
 function toast(msg) {
@@ -157,7 +157,7 @@ function renderProducts() {
   const list = filteredProducts();
   if (!list.length) {
     els.grid.innerHTML =
-      '<p class="cart-empty">Nuk u gjet asnjë produkt. Provo një filtër tjetër.</p>';
+      '<p class="cart-empty">Нема производи. Пробајте друг филтер.</p>';
     return;
   }
 
@@ -174,8 +174,8 @@ function renderProducts() {
         <h3 class="product-title">${p.title}</h3>
         <p class="product-desc">${p.desc}</p>
         <div class="product-row">
-          <span class="product-price">${formatLeke(p.price)}</span>
-          <button class="product-add" type="button" data-add="${p.id}">Shto në shportë</button>
+          <span class="product-price">${formatMKD(p.price)}</span>
+          <button class="product-add" type="button" data-add="${p.id}">Додај</button>
         </div>
       </div>
     </article>`
@@ -186,8 +186,8 @@ function renderProducts() {
 function renderIg() {
   els.igGrid.innerHTML = IG_POSTS.map(
     (p) => `
-    <a class="ig-post" href="https://www.instagram.com/pet.shop.online_/" target="_blank" rel="noopener" data-likes="♥ ${p.likes}">
-      <img src="${p.img}" alt="Postim Instagram" loading="lazy" />
+    <a class="ig-post" href="https://www.instagram.com/herdiamond.mk/" target="_blank" rel="noopener" data-likes="♥ ${p.likes}">
+      <img src="${p.img}" alt="Instagram post" loading="lazy" />
     </a>`
   ).join("");
 }
@@ -208,8 +208,8 @@ function renderCart() {
 
   if (!state.cart.length) {
     els.cartItems.innerHTML =
-      '<p class="cart-empty">Shporta është bosh. Shto produkte për pitch!</p>';
-    els.cartTotal.textContent = formatLeke(0);
+      '<p class="cart-empty">Кошничката е празна. Додајте парчиња за pitch!</p>';
+    els.cartTotal.textContent = formatMKD(0);
     return;
   }
 
@@ -222,15 +222,15 @@ function renderCart() {
         <img src="${p.img}" alt="" />
         <div>
           <h4>${p.title}</h4>
-          <p>${item.qty} × ${formatLeke(p.price)}</p>
+          <p>${item.qty} × ${formatMKD(p.price)}</p>
         </div>
-        <button class="cart-line-remove" type="button" data-remove="${p.id}">Hiq</button>
+        <button class="cart-line-remove" type="button" data-remove="${p.id}">Отстрани</button>
       </div>`;
     })
     .join("");
 
   const total = cartSubtotal() + SHIPPING;
-  els.cartTotal.textContent = formatLeke(total);
+  els.cartTotal.textContent = formatMKD(total);
 }
 
 function addToCart(id) {
@@ -239,7 +239,7 @@ function addToCart(id) {
   else state.cart.push({ id, qty: 1 });
   saveCart();
   renderCart();
-  toast("U shtua në shportë ✓");
+  toast("Додадено во кошничка ✓");
   els.cartCount.animate(
     [{ transform: "scale(1)" }, { transform: "scale(1.35)" }, { transform: "scale(1)" }],
     { duration: 320 }
@@ -288,6 +288,39 @@ function observeReveals() {
     { threshold: 0.12 }
   );
   document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+}
+
+function initHeroVideo() {
+  const video = document.querySelector(".hero-video");
+  if (!video) return;
+  video.play().catch(() => {
+    document.addEventListener(
+      "click",
+      () => video.play(),
+      { once: true }
+    );
+  });
+}
+
+function initLoader() {
+  const loader = document.getElementById("loader");
+  if (!loader) return;
+
+  document.body.classList.add("is-loading");
+  const minTime = 2000;
+  const started = Date.now();
+
+  function finish() {
+    const wait = Math.max(0, minTime - (Date.now() - started));
+    setTimeout(() => {
+      loader.classList.add("is-done");
+      document.body.classList.remove("is-loading");
+      setTimeout(() => loader.remove(), 700);
+    }, wait);
+  }
+
+  if (document.readyState === "complete") finish();
+  else window.addEventListener("load", finish, { once: true });
 }
 
 function bind() {
@@ -343,10 +376,10 @@ function bind() {
 
   document.getElementById("checkoutBtn").addEventListener("click", () => {
     if (!state.cart.length) {
-      toast("Shporta është bosh");
+      toast("Кошничката е празна");
       return;
     }
-    toast("Faleminderit! (demo pitch)");
+    toast("Ви благодариме! (demo pitch)");
     state.cart = [];
     saveCart();
     renderCart();
@@ -355,9 +388,10 @@ function bind() {
 
   window.addEventListener("scroll", () => {
     els.header.classList.toggle("is-scrolled", window.scrollY > 12);
+    els.header.classList.toggle("is-over-hero", window.scrollY < window.innerHeight * 0.85);
   });
+  els.header.classList.add("is-over-hero");
 
-  // Subtle parallax on IG window
   const ig = document.getElementById("igWindow");
   window.addEventListener(
     "pointermove",
@@ -379,3 +413,5 @@ renderIg();
 renderCart();
 bind();
 observeReveals();
+initLoader();
+initHeroVideo();
